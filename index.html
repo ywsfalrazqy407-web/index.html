@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أكواريوم - تجربة كاملة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- الخلفية الثابتة للموقع بالكامل -->
+    <div class="ocean">
+        <div class="bubbles">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+        </div>
+    </div>
+
+    <!-- بار التنقل الثابت -->
+    <header>
+        <nav>
+            <div class="logo">AQUARIUM 🌊</div>
+            <ul>
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#shows">العروض</a></li>
+                <li><a href="#videos">المعرض</a></li>
+                <li><a href="#booking">الحجز والدفع</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- الصفحات المتنقلة -->
+    <main class="main-container">
+        
+        <!-- صفحة 1: الرئيسية -->
+        <section id="home" class="full-page">
+            <div class="hero-content">
+                <h1>مرحباً بك في عالم الأعماق</h1>
+                <p>اكتشف أسرار المحيط في تجربة غامرة وفريدة من نوعها.</p>
+                <a href="#shows" class="scroll-btn">ابدأ الجولة ↓</a>
+            </div>
+        </section>
+
+        <!-- صفحة 2: معرض العروض -->
+        <section id="shows" class="full-page">
+            <h2 class="section-title">العروض الستة المتاحة حاليا </h2>
+            <div class="shows-grid">
+                <div class="show-card" data-price="85" data-name="نفق القروش">
+                    <img src="1_17.png" alt="Shark">
+                    <h3>نفق القروش</h3>
+                    <button class="add-to-cart">85 جنيه - إضافة</button>
+                </div>
+                <div class="show-card" data-price="100" data-name="عرض الدلافين">
+                    <img src="Dolphina-3-1722432037.png" alt="Dolphin">
+                    <h3>عرض الدلافين</h3>
+                    <button class="add-to-cart">100 جنيه - إضافة</button>
+                </div>
+                <div class="show-card" data-price="80" data-name="عروس البحر">
+                    <img src="تنزيل.jpg" alt="Jelly">
+                    <h3>عالم القناديل</h3>
+                    <button class="add-to-cart">80 جنيه - إضافة</button>
+                </div>
+                <div class="show-card" data-price="100" data-name="البطاريق">
+                    <img src="بطاريق.jpg" alt="Penguin">
+                    <h3>ركن البطاريق</h3>
+                    <button class="add-to-cart">100 جنيه - إضافة</button>
+                </div>
+                <div class="show-card" data-price="75" data-name="الشعاب المرجانية">
+                    <img src="image.jpg" alt="Coral">
+                    <h3>الشعاب المرجانية</h3>
+                    <button class="add-to-cart">75 جنيه - إضافة</button>
+                </div>
+                <div class="show-card" data-price="80" data-name="الغوص الحر">
+                    <img src="https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?w=300" alt="Turtle">
+                    <h3>الغوص مع السلاحف</h3>
+                    <button class="add-to-cart">80 جنيه - إضافة</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- صفحة 3: الفيديوهات -->
+        <!-- صفحة 3: الفيديوهات المحلية -->
+<section id="videos" class="full-page">
+    <h2 class="page-title">عروض الفيديو الحية</h2>
+    <div class="video-flex">
+        
+        <!-- الفيديو الأول -->
+        <div class="video-wrapper">
+            <video controls>
+                <source src="Dolphin Show.mp4" type="video/mp4">
+               
+            </video>
+            <p class="video-caption">عرض الدلافين المسجل`</p>
+        </div>
+
+        <!-- الفيديو الثاني -->
+        <div class="video-wrapper">
+            <video controls>
+                <source src="document_6041752485515762086.mp4" type="video/mp4">
+             
+            </video>
+            <p class="video-caption">جولة القروش</p>
+        </div>
+        
+    </div>
+</section>
+
+        <!-- صفحة 4: الحجز والدفع -->
+        <section id="booking" class="full-page">
+            <div class="payment-wrapper">
+                <div class="cart-info">
+                    <h3>سلة الحجز 🛒</h3>
+                    <ul id="cart-items"></ul>
+                    <hr>
+                    <p>الإجمالي: <span id="total-price">0</span> جنيه</p>
+                </div>
+                <form id="payment-form">
+                    <h3>إتمام الدفع الآمن</h3>
+                    <input type="text" placeholder="اسم حامل البطاقة" required>
+                    <input type="text" placeholder="رقم الكريدت كارد (16 رقم)" maxlength="16" required>
+                    <div style="display:flex; gap:10px;">
+                        <input type="text" placeholder="MM/YY" required>
+                        <input type="password" placeholder="CVV" required>
+                    </div>
+                    <button type="submit" class="pay-btn">تأكيد الدفع وإصدار التذكرة</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- التذكرة (تظهر بعد الدفع) -->
+    <div id="ticket-modal" class="modal">
+        <div class="ticket-box">
+            <div class="ticket-header">أكواريوم المدينة - تذكرة دخول</div>
+            <div class="ticket-body" id="ticket-content"></div>
+            <div class="qr-placeholder">QR-CODE-VIRTUAL</div>
+            <button onclick="closeModal()">تحميل التذكرة وإغلاق</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
